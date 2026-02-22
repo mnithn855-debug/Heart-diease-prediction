@@ -127,4 +127,4 @@ else:
     st.info("⬅️ Upload a CSV to begin")
 
 st.markdown("---")
-st.markdown("Built with ❤️ using Streamlit by Bhanu Prakash Selvam")
+st.markdown("Built with ❤️ using Streamlit by Nithin")
